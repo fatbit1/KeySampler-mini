@@ -48,7 +48,7 @@ after power-off, hit the pad again to capture it.
 
 KeySampler, how it works (5 min): installing, capturing a sound, playing it, shaping it, and a demo on a real S2400.
 
-VIDEO_HERE
+
 
 [Download in full quality (1080p MP4, 30 MB)](docs/KeySampler_how_it_works.mp4). The video shows the full KeySampler; some features in it
 (the sine wave, the filter types and glide) are not in KeySampler-mini. Chapter 12 of the manual lists what the mini includes.
