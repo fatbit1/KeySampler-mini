@@ -44,6 +44,12 @@ the bus replaces the old one. No resampling, no file management.
 Set **Bus Capture** to On Mute to capture new sounds silently, or Off to keep the current sound. The captured sound lives in memory only:
 after power-off, hit the pad again to capture it.
 
+## Video tutorial
+
+**[Watch: KeySampler, how it works (MP4, 5 min)](docs/KeySampler_how_it_works.mp4)**: installing, capturing a sound,
+playing it, shaping it, and a demo on a real S2400. The video shows the full KeySampler; some features in it
+(the sine wave, the filter types and glide) are not in KeySampler-mini. Chapter 12 of the manual lists what the mini includes.
+
 ## Manual
 
 KeySampler-mini shares the KeySampler manual: **[KeySampler manual (PDF)](docs/KeySampler_Manual.pdf)**.
